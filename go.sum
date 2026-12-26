@@ -50,7 +50,7 @@ github.com/vettid/vettid-relay v0.0.0-20261004125620-d3a1b451d21e h1:5Mj2zyuM6lz
 github.com/vettid/vettid-relay v0.0.0-20261004125620-d3a1b451d21e/go.mod h1:d+zS5Kxndcr/zEndHaDVEZaWeuGWFuE9Mh45k3PiCxg=
 github.com/vettid/vettid-vault v0.0.0-20261010231811-f6614b97e069 h1:YNA/wUBFZNXHwtxebSRdCLr9hVw/RUI3NHKq0b4c/5w=
 github.com/vettid/vettid-vault v0.0.0-20261010231811-f6614b97e069/go.mod h1:3jPJcqtxrqgkqgd7nSfakQIW/EiIon0R0jiIscqWAPo=
-golang.org/x/crypto v0.57.0 h1:3ZVCjf8Ggz7zneR/EHRVx68Ctf+2pmIMP2UFhh9cC6M=
-golang.org/x/crypto v0.57.0/go.mod h1:Fdz0i5U6CoizGwLda9DttjSk6qlZo25zYNtR+ycvuZA=
-golang.org/x/sys v0.48.0 h1:bbX/i/6MgT9BVLM9RT1thmxL04yeTAhbEz4SyadbXoo=
-golang.org/x/sys v0.48.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
+golang.org/x/crypto v0.59.0 h1:xS2jhqYbzNrpvkWP2YTDf4TJwBy3ykR03i8vFDxEc7c=
+golang.org/x/crypto v0.59.0/go.mod h1:veDyUwATGs3c+vN3VfTbzViMGXeTBk3WyhBOkn+F/4U=
+golang.org/x/sys v0.50.0 h1:dkKZEFTEKaLr1sjhs0WiKqoi8Jj5nHbS3Njmx1UoMJs=
+golang.org/x/sys v0.50.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
